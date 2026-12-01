@@ -2,20 +2,19 @@
 
 Aplikacja napisana w języku Python (PyQt6 + QtWebEngine) przeznaczona do przeglądania, analizowania, tłumaczenia offline oraz generowania raportów z konwersacji (PDF i HTML).
 
-UWAGA
+---
 
-W tej wersji aplikacja wspiera jedynie obsługę prostych modeli dwujęzycznych typu MarianMT. Obecnie nie są wspierane modele wielojęzyczne np. typu MAMMOTH. 
+## ! UWAGA !
+
+W tej wersji aplikacja wspiera jedynie obsługę prostych modeli dwujęzycznych typu MarianMT. Obecnie nie są wspierane modele wielojęzyczne np. typu MAMMOTH.
 
 ---
 
-## Szybki start
+## Instalacja
 
-1. Upewnij się, że w katalogu głównym projektu znajduje się plik **`main.py`**, **`requirements.txt`** oraz katalog **`resources/`**.
-2. Uruchom odpowiedni skrypt instalacyjny:
-   * **Windows:** Kliknij dwukrotnie plik `install_windows.bat`.
-   * **Linux:** W terminalu wykonaj `./install_linux.sh`.
-
-Skrypty automatycznie utworzą wirtualne środowisko (`venv`) oraz zainstalują niezbędne biblioteki.
+```
+pip install -r requirements.txt
+```
 
 ---
 
