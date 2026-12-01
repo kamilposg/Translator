@@ -2,8 +2,6 @@
 
 Aplikacja napisana w języku Python (PyQt6 + QtWebEngine) przeznaczona do przeglądania, analizowania, tłumaczenia offline oraz generowania raportów z konwersacji (PDF i HTML).
 
----
-
 ## ! UWAGA !
 
 W tej wersji aplikacja wspiera jedynie obsługę prostych modeli dwujęzycznych typu MarianMT. Obecnie nie są wspierane modele wielojęzyczne np. typu MAMMOTH.
