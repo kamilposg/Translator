@@ -6,7 +6,6 @@ Aplikacja napisana w języku Python (PyQt6 + QtWebEngine) przeznaczona do przegl
 
 W tej wersji aplikacja wspiera jedynie obsługę prostych modeli dwujęzycznych typu MarianMT. Obecnie nie są wspierane modele wielojęzyczne np. typu MAMMOTH.
 
----
 
 ## Instalacja
 
@@ -14,7 +13,6 @@ W tej wersji aplikacja wspiera jedynie obsługę prostych modeli dwujęzycznych 
 pip install -r requirements.txt
 ```
 
----
 
 ## Instrukcja obsługi i funkcjonalności
 
